@@ -1,0 +1,1 @@
+"""Matchbook Exchange adapter."""

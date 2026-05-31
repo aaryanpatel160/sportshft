@@ -1,0 +1,5 @@
+.env
+certs/
+.usage/
+__pycache__/
+*.py[cod]
